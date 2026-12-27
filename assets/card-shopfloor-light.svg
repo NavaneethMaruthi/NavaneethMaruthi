@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="358" viewBox="0 0 480 358" role="img" aria-label="Shopfloor Assistant: Offline multimodal AI for maintenance technicians on networks cut off from the cloud. 92/100 on the practice pack, Wi-Fi off">
+<style>
+  .a-line{fill:none;stroke:#e0a200;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  .a-thick{stroke-width:10} .a-dash{stroke-width:2.5;stroke-dasharray:8 7}
+  .a-ink{fill:none;stroke:#141a21;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .a-ink-f{fill:#141a21}
+  .a-stop{fill:#f2f3ef;stroke:#141a21;stroke-width:3}
+  .a-hot{fill:#141a21;stroke:#f2f3ef;stroke-width:3}
+  .a-tag{fill:#141a21} .a-tag-text{font:500 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#f2f3ef}
+  .a-tile rect,.a-panel{fill:#f2f3ef;stroke:#141a21;stroke-width:2.5}
+  .a-panel--c{fill:#e0a200}
+  .a-small{font:600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .a-grid{stroke:#d1d2d0;stroke-width:1}
+  .a-candle{fill:#e0a200;stroke:#141a21;stroke-width:2} .a-candle-down{fill:#f2f3ef;stroke:#141a21;stroke-width:2}
+  .a-body circle,.a-body path,.a-body rect{fill:#f2f3ef;stroke:#141a21;stroke-width:2.5;stroke-linejoin:round}
+  .a-sev{stroke:#141a21;stroke-width:2} .a-sev--low{fill:#3a9a5a} .a-sev--mid{fill:#e3a400} .a-sev--high{fill:#d3342b}
+  .ctx{font:500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#5c6570}
+  .ttl{font:800 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21;letter-spacing:-0.3px}
+  .t{font:400 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .val{font:600 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#a77c09}
+  .lbl{font:400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .go{font:600 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21}
+</style>
+<rect x="1.5" y="1.5" width="477" height="355" rx="12" fill="#f2f3ef" stroke="#141a21" stroke-width="3"/>
+<path d="M13.5 1.5 H466.5 A12 12 0 0 1 478.5 13.5 V176 H1.5 V13.5 A12 12 0 0 1 13.5 1.5 Z" fill="#f0e8d0"/>
+<path d="M1.5 176 H478.5" stroke="#141a21" stroke-width="3"/>
+<rect x="1.5" y="1.5" width="477" height="355" rx="12" fill="none" stroke="#141a21" stroke-width="3"/>
+<svg x="70" y="14" width="340" height="150" viewBox="0 0 400 250"><g class="a-tile">
+           <rect x="34" y="22" width="56" height="34" rx="5"/><rect x="34" y="66" width="56" height="34" rx="5"/>
+           <rect x="34" y="110" width="56" height="34" rx="5"/><rect x="34" y="154" width="56" height="34" rx="5"/>
+           <rect x="34" y="198" width="56" height="34" rx="5"/>
+         </g>
+         <circle class="a-ink-f" cx="62" cy="39" r="7" />
+         <path class="a-ink" d="M46 83 l6 -6 l6 10 l6 -14 l6 18 l6 -8 l6 4" />
+         <path class="a-ink" d="M50 121 h24 M50 127 h24 M50 133 h16" />
+         <path class="a-ink" d="M56 164 l-6 7 l6 7 M68 164 l6 7 l-6 7" />
+         <path class="a-ink" d="M48 207 h28 v16 h-28 z M56 207 v16 M68 207 v16" />
+         <path class="a-line" d="M92 39 C150 39 160 125 214 125 M92 83 C150 83 160 125 214 125 M92 127 H214 M92 171 C150 171 160 125 214 125 M92 215 C150 215 160 125 214 125" />
+         <rect class="a-panel" x="214" y="70" width="150" height="100" rx="8" />
+         <path class="a-ink" d="M196 182 H382 L370 196 H208 Z" />
+         <path class="a-line a-thick" d="M240 120 h20 M270 120 h40 M240 138 h60 M310 138 h28" />
+         <path class="a-ink" d="M300 36 c-14 0 -20 -16 -6 -20 c4 -12 24 -12 28 0 c14 2 12 20 -2 20 z M292 12 L334 44" /></svg>
+<text class="ctx" x="24" y="204">IEEE AI Hackathon 2026</text>
+<text class="ttl" x="24" y="234">Shopfloor Assistant</text>
+<text class="t" x="24" y="262">Offline multimodal AI for maintenance technicians on</text><text class="t" x="24" y="282">networks cut off from the cloud.</text>
+<path d="M24 302 H456" stroke="#d3d7d0" stroke-width="1"/>
+<text x="24" y="330"><tspan class="val">92/100</tspan><tspan class="lbl" dx="10">on the practice pack, Wi-Fi off</tspan></text>
+</svg>

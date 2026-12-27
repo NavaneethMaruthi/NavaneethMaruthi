@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-label="Results: 2 years building production data pipelines at Cognizant. New data source onboarding cut from 24 hours to 3. 99.98% uptime on a 24/7 MBTA data collector. 92 of 100 for an offline AI assistant with Wi-Fi off.">
+<style>.v{font:600 34px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#b9c7ff;letter-spacing:-1px} .l{font:400 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#c9cccc}</style>
+<rect width="1200" height="152" rx="16" fill="#1c2645"/>
+<path d="M48 34 V118" stroke="#596075" stroke-width="2"/>
+<text class="v" x="66" y="70">2 yrs</text><text class="l" x="66" y="98">production data pipelines</text><text class="l" x="66" y="118">at Cognizant</text><path d="M330 34 V118" stroke="#596075" stroke-width="2"/>
+<text class="v" x="348" y="70">24h → 3h</text><text class="l" x="348" y="98">to onboard a new data source</text><text class="l" x="348" y="118">after my pipeline work</text><path d="M612 34 V118" stroke="#596075" stroke-width="2"/>
+<text class="v" x="630" y="70">99.98%</text><text class="l" x="630" y="98">uptime on my 24/7</text><text class="l" x="630" y="118">MBTA data collector</text><path d="M894 34 V118" stroke="#596075" stroke-width="2"/>
+<text class="v" x="912" y="70">92/100</text><text class="l" x="912" y="98">offline AI assistant,</text><text class="l" x="912" y="118">with Wi-Fi off</text>
+</svg>

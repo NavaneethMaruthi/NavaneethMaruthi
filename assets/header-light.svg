@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Navaneeth Maruthi, software and data engineer in Boston. I turn messy real-world data into systems people can rely on. Career: Cognizant 2022 to 2024, MS Computer Science at Northeastern to 2027, Northeastern Arboretum 2026, open to full-time roles in 2027.">
+<style>
+  .hi{font:600 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1f45d3}
+  .h1{font:800 54px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21;letter-spacing:-1.6px}
+  .sub{font:400 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .pill{font:600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21}
+  .yr{font:600 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#1f45d3}
+  .org{font:700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21}
+  .role{font:400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#5c6570}
+</style>
+<rect width="1200" height="440" rx="16" fill="#f2f3ef"/>
+<text class="hi" x="48" y="72">Hi, I’m Navaneeth.</text>
+<text class="h1" x="46" y="136">I turn messy real-world data into</text>
+<text class="h1" x="46" y="198">systems people can rely on.</text>
+<text class="sub" x="48" y="244">Software and data engineer in Boston. MS Computer Science, Northeastern, May 2027.</text>
+<rect x="874" y="44" width="282" height="40" rx="20" fill="#fbfbf8" stroke="#141a21" stroke-width="2"/>
+<circle cx="898" cy="64" r="6" fill="#b86e00"/>
+<text class="pill" x="914" y="70">Open to full-time roles, 2027</text>
+<path d="M60 318 H305" stroke="#1f45d3" stroke-width="6"/><path d="M305 318 H550" stroke="#1f45d3" stroke-width="6"/><path d="M550 318 H795" stroke="#1f45d3" stroke-width="6"/><path d="M795 318 H1040" stroke="#d3d7d0" stroke-width="6" stroke-dasharray="10 8"/><circle cx="60" cy="318" r="11" fill="#f2f3ef" stroke="#141a21" stroke-width="4"/><text class="yr" x="49" y="358">2022</text><text class="org" x="49" y="380">Cognizant</text><text class="role" x="49" y="400">SWE intern</text><circle cx="305" cy="318" r="11" fill="#f2f3ef" stroke="#141a21" stroke-width="4"/><text class="yr" x="294" y="358">2022–24</text><text class="org" x="294" y="380">Cognizant</text><text class="role" x="294" y="400">Software engineer</text><rect x="539" y="307" width="22" height="22" rx="5" fill="#f2f3ef" stroke="#141a21" stroke-width="4"/><text class="yr" x="539" y="358">to 2027</text><text class="org" x="539" y="380">Northeastern</text><text class="role" x="539" y="400">MS Computer Science</text><circle cx="795" cy="318" r="11" fill="#f2f3ef" stroke="#141a21" stroke-width="4"/><text class="yr" x="784" y="358">2026</text><text class="org" x="784" y="380">NU Arboretum</text><text class="role" x="784" y="400">Tech associate</text><circle cx="1040" cy="318" r="11" fill="#f2f3ef" stroke="#1f45d3" stroke-width="4" stroke-dasharray="5 4"/><text class="yr" x="1029" y="358">2027</text><text class="org" x="1029" y="380">Your team?</text><text class="role" x="1029" y="400">Full-time, data or SWE</text>
+</svg>

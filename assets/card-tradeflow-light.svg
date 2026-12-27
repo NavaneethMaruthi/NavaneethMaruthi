@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="358" viewBox="0 0 480 358" role="img" aria-label="TradeFlow: A trading engine that prices latency in dollars and trips a breaker when it costs too much. $500/min slippage trips the circuit breaker">
+<style>
+  .a-line{fill:none;stroke:#2f8f46;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  .a-thick{stroke-width:10} .a-dash{stroke-width:2.5;stroke-dasharray:8 7}
+  .a-ink{fill:none;stroke:#141a21;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .a-ink-f{fill:#141a21}
+  .a-stop{fill:#f2f3ef;stroke:#141a21;stroke-width:3}
+  .a-hot{fill:#141a21;stroke:#f2f3ef;stroke-width:3}
+  .a-tag{fill:#141a21} .a-tag-text{font:500 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#f2f3ef}
+  .a-tile rect,.a-panel{fill:#f2f3ef;stroke:#141a21;stroke-width:2.5}
+  .a-panel--c{fill:#2f8f46}
+  .a-small{font:600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .a-grid{stroke:#d1d2d0;stroke-width:1}
+  .a-candle{fill:#2f8f46;stroke:#141a21;stroke-width:2} .a-candle-down{fill:#f2f3ef;stroke:#141a21;stroke-width:2}
+  .a-body circle,.a-body path,.a-body rect{fill:#f2f3ef;stroke:#141a21;stroke-width:2.5;stroke-linejoin:round}
+  .a-sev{stroke:#141a21;stroke-width:2} .a-sev--low{fill:#3a9a5a} .a-sev--mid{fill:#e3a400} .a-sev--high{fill:#d3342b}
+  .ctx{font:500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#5c6570}
+  .ttl{font:800 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21;letter-spacing:-0.3px}
+  .t{font:400 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .val{font:600 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#276e3c}
+  .lbl{font:400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#3b444e}
+  .go{font:600 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#141a21}
+</style>
+<rect x="1.5" y="1.5" width="477" height="355" rx="12" fill="#f2f3ef" stroke="#141a21" stroke-width="3"/>
+<path d="M13.5 1.5 H466.5 A12 12 0 0 1 478.5 13.5 V176 H1.5 V13.5 A12 12 0 0 1 13.5 1.5 Z" fill="#d9e6d9"/>
+<path d="M1.5 176 H478.5" stroke="#141a21" stroke-width="3"/>
+<rect x="1.5" y="1.5" width="477" height="355" rx="12" fill="none" stroke="#141a21" stroke-width="3"/>
+<svg x="70" y="14" width="340" height="150" viewBox="0 0 400 250"><path class="a-grid" d="M20 60 H380 M20 110 H380 M20 160 H380 M20 210 H380" />
+         <path class="a-ink" d="M40 106 V164" /><rect class="a-candle" x="32" y="120" width="16" height="30" /><path class="a-ink" d="M70 96 V146" /><rect class="a-candle" x="62" y="110" width="16" height="22" /><path class="a-ink" d="M100 98 V154" /><rect class="a-candle-down" x="92" y="112" width="16" height="28" /><path class="a-ink" d="M130 82 V132" /><rect class="a-candle" x="122" y="96" width="16" height="22" /><path class="a-ink" d="M160 72 V118" /><rect class="a-candle" x="152" y="86" width="16" height="18" /><path class="a-ink" d="M190 78 V124" /><rect class="a-candle-down" x="182" y="92" width="16" height="18" /><path class="a-ink" d="M220 60 V106" /><rect class="a-candle" x="212" y="74" width="16" height="18" /><path class="a-ink" d="M250 50 V94" /><rect class="a-candle" x="242" y="64" width="16" height="16" />
+         <path class="a-line a-dash" d="M20 60 H380" />
+         <rect class="a-panel" x="282" y="150" width="92" height="64" rx="8" />
+         <circle class="a-ink-f" cx="300" cy="190" r="5" /><circle class="a-ink-f" cx="356" cy="190" r="5" />
+         <path class="a-line a-thick" d="M300 190 L346 168" />
+         <text class="a-small" x="328" y="234" text-anchor="middle">breaker open</text></svg>
+<text class="ctx" x="24" y="204">Team of two, distributed systems</text>
+<text class="ttl" x="24" y="234">TradeFlow</text>
+<text class="t" x="24" y="262">A trading engine that prices latency in dollars and</text><text class="t" x="24" y="282">trips a breaker when it costs too much.</text>
+<path d="M24 302 H456" stroke="#d3d7d0" stroke-width="1"/>
+<text x="24" y="330"><tspan class="val">$500/min</tspan><tspan class="lbl" dx="10">slippage trips the circuit breaker</tspan></text>
+</svg>

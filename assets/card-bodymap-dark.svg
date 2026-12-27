@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="358" viewBox="0 0 480 358" role="img" aria-label="BodyMap 3D: Log pain by clicking where it hurts on a 3D body, with insights from a local LLM. 3D click-to-log on front and back">
+<style>
+  .a-line{fill:none;stroke:#d9467a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  .a-thick{stroke-width:10} .a-dash{stroke-width:2.5;stroke-dasharray:8 7}
+  .a-ink{fill:none;stroke:#e6edf3;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .a-ink-f{fill:#e6edf3}
+  .a-stop{fill:#0d1117;stroke:#e6edf3;stroke-width:3}
+  .a-hot{fill:#e6edf3;stroke:#0d1117;stroke-width:3}
+  .a-tag{fill:#e6edf3} .a-tag-text{font:500 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#0d1117}
+  .a-tile rect,.a-panel{fill:#0d1117;stroke:#e6edf3;stroke-width:2.5}
+  .a-panel--c{fill:#d9467a}
+  .a-small{font:600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#c3c8c9}
+  .a-grid{stroke:#2e3238;stroke-width:1}
+  .a-candle{fill:#d9467a;stroke:#e6edf3;stroke-width:2} .a-candle-down{fill:#0d1117;stroke:#e6edf3;stroke-width:2}
+  .a-body circle,.a-body path,.a-body rect{fill:#0d1117;stroke:#e6edf3;stroke-width:2.5;stroke-linejoin:round}
+  .a-sev{stroke:#e6edf3;stroke-width:2} .a-sev--low{fill:#3a9a5a} .a-sev--mid{fill:#e3a400} .a-sev--high{fill:#d3342b}
+  .ctx{font:500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8d96a0}
+  .ttl{font:800 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#e6edf3;letter-spacing:-0.3px}
+  .t{font:400 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#c3c8c9}
+  .val{font:600 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#e2749b}
+  .lbl{font:400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#c3c8c9}
+  .go{font:600 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#e6edf3}
+</style>
+<rect x="1.5" y="1.5" width="477" height="355" rx="12" fill="#0d1117" stroke="#e6edf3" stroke-width="3"/>
+<path d="M13.5 1.5 H466.5 A12 12 0 0 1 478.5 13.5 V176 H1.5 V13.5 A12 12 0 0 1 13.5 1.5 Z" fill="#321b29"/>
+<path d="M1.5 176 H478.5" stroke="#e6edf3" stroke-width="3"/>
+<rect x="1.5" y="1.5" width="477" height="355" rx="12" fill="none" stroke="#e6edf3" stroke-width="3"/>
+<svg x="70" y="14" width="340" height="150" viewBox="0 0 400 250"><g class="a-body">
+           <circle cx="200" cy="36" r="18" />
+           <rect x="192" y="52" width="16" height="12" />
+           <path d="M178 62 h44 q12 0 12 12 v66 q0 8 -8 8 h-52 q-8 0 -8 -8 v-66 q0 -12 12 -12 z" />
+           <rect x="146" y="66" width="16" height="92" rx="8" /><rect x="238" y="66" width="16" height="92" rx="8" />
+           <rect x="172" y="152" width="25" height="88" rx="10" /><rect x="203" y="152" width="25" height="88" rx="10" />
+         </g>
+         <circle class="a-sev a-sev--mid" cx="186" cy="92" r="8" />
+         <circle class="a-sev a-sev--high" cx="246" cy="118" r="8" />
+         <circle class="a-sev a-sev--low" cx="216" cy="198" r="8" />
+         <path class="a-ink" d="M254 118 H300" /><rect class="a-panel" x="300" y="98" width="78" height="44" rx="6" />
+         <path class="a-line a-thick" d="M312 114 h40 M312 128 h26" /></svg>
+<text class="ctx" x="24" y="204">Personal project, full stack</text>
+<text class="ttl" x="24" y="234">BodyMap 3D</text>
+<text class="t" x="24" y="262">Log pain by clicking where it hurts on a 3D body,</text><text class="t" x="24" y="282">with insights from a local LLM.</text>
+<path d="M24 302 H456" stroke="#30363d" stroke-width="1"/>
+<text x="24" y="330"><tspan class="val">3D</tspan><tspan class="lbl" dx="10">click-to-log on front and back</tspan></text>
+</svg>
